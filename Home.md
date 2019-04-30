@@ -26,8 +26,16 @@ Some examples of possible hand gestures and their corresponding TV input:
 By the end of the project we hope to have a prototype that can receive gestures, which will then trigger certain TV functions. This could potentially be placed in the arm of a chair to allow the device to be ergonomic and convenient for the user. This project has potential to help a disabled person interact with a TV. If a TV remote requires fine motor skills that a disabled person does not possess, a gesture-based system would be easier. It could also potentially help a blind person since it can be embedded in a chair arm and not get lost.
 
 ## Timeline
-Ordered the gesture sensors and the IR transmitters/receivers.
 
+### 03-16-19
+Submitted project proposal
+
+### 03-**-19
+Ordered the gesture sensors and the IR transmitters/receivers.
+### 03-**-19 
+Received gesture sensors and IR transmitters/receivers.
+
+###3-27-19
 Tried to get gesture sensors to work, but we think we need to solder the pins for it to work.
 
 We soldered the pins and got the gesture sensors to work. We learned one of the gesture sensors would not be good for our project, as it requires the motion to be very close to the sensor. We plan on one of our other 2 sensors for the project. 
